@@ -1,0 +1,70 @@
+{
+    "version": "v1.0.0",
+    "repository": "EKULF",
+    "files": [
+        {
+            "filename": "Auth.vbs",
+            "size": 1330,
+            "sha256": "7c2bcbe3d643b685285475451aff62856dd40393418e11e3daf9a3fda1978374",
+            "chunks": [
+                {
+                    "name": "Auth.vbs",
+                    "size": 1330,
+                    "sha256": "7c2bcbe3d643b685285475451aff62856dd40393418e11e3daf9a3fda1978374",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/Auth.vbs"
+                }
+            ]
+        },
+        {
+            "filename": "bluestacks.conf",
+            "size": 9431,
+            "sha256": "ad6106296553fcbcdf7c4eb9ebe05f643899ec022e1f1e9175efde8233cc82ca",
+            "chunks": [
+                {
+                    "name": "bluestacks.conf",
+                    "size": 9431,
+                    "sha256": "ad6106296553fcbcdf7c4eb9ebe05f643899ec022e1f1e9175efde8233cc82ca",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/bluestacks.conf"
+                }
+            ]
+        },
+        {
+            "filename": "BlueStacksMicroInstaller.exe",
+            "size": 232566755,
+            "sha256": "3bb842020fa15135e963af58a5bafb0138eb57a81a1d47001a85b692adb0b8da",
+            "chunks": [
+                {
+                    "name": "BlueStacksMicroInstaller.exe",
+                    "size": 232566755,
+                    "sha256": "3bb842020fa15135e963af58a5bafb0138eb57a81a1d47001a85b692adb0b8da",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/BlueStacksMicroInstaller.exe"
+                }
+            ]
+        },
+        {
+            "filename": "Pie64_5.22.75.6322.exe",
+            "size": 4654316731,
+            "sha256": "f3b5f8853a1c45c2806f64ff8f281ab7c01bb54a8fc001f7337e380563bd20e2",
+            "chunks": [
+                {
+                    "name": "Pie64_5.22.75.6322.exe.part001",
+                    "size": 1825361100,
+                    "sha256": "7a857b0143810d6a8afc17f3e0d3291382f36f69057824227ff96a8eae1d8c89",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/Pie64_5.22.75.6322.exe.part001"
+                },
+                {
+                    "name": "Pie64_5.22.75.6322.exe.part002",
+                    "size": 1825361100,
+                    "sha256": "8a4e71c4b68dbab27c286f3993c99164ba9bee5a5e42a0fcc0bf50087f5f29a9",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/Pie64_5.22.75.6322.exe.part002"
+                },
+                {
+                    "name": "Pie64_5.22.75.6322.exe.part003",
+                    "size": 1003594531,
+                    "sha256": "6963173b992ac9e33dadded917b1184f2840e4494230fa023c2580ec423ee191",
+                    "url": "https://github.com/scarlet35ff-arch/EKULF/releases/download/v1.0.0/Pie64_5.22.75.6322.exe.part003"
+                }
+            ]
+        }
+    ]
+}
